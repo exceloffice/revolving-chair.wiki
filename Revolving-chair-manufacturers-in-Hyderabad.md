@@ -2,7 +2,7 @@ Are you in the search for the best office revolving chair manufacturers in Hyder
  Among the different type of chairs that we manufacture one is mesh chairs which has huge demand from clients all over the world.  Furnished with height adjustment facility, chrome plated metal base, rotation bar and spinning wheels for easy movement purpose, these chairs have gone through necessary quality testing measures to prove their defect free nature.  We offer chairs with various colour combination which are used in offices, restaurants, corporate world and many other places.  our Chairs helps to keep employees more comfortable at work. Our chairs are manufactured with dimensions of adjustable height and headrest. These chairs are available in numerous specifications and modified options to choose from.
 
 # Specification
-Brand	Fort
+Brand	Excel office
 Material	Mesh
 Seat Material	Fabric
 Color	Black
